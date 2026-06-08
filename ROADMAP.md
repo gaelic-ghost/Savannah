@@ -40,7 +40,7 @@ In Progress
 
 ### Scope
 
-- [ ] Establish the repository guidance, validation, README, and roadmap skeletons.
+- [x] Establish the repository guidance, validation, README, and roadmap skeletons.
 - [ ] Confirm the Xcode project, app target, test targets, and Safari extension target build cleanly.
 - [ ] Replace placeholder app behavior with the first intentional Savannah-facing surface.
 
@@ -55,7 +55,7 @@ In Progress
 
 - [ ] Local repo-maintenance validation passes.
 - [ ] Debug build passes for the app and extension targets.
-- [ ] README and roadmap describe the current project state without template placeholders outside intentionally user-owned prose.
+- [x] README and roadmap describe the current project state without template placeholders outside intentionally user-owned prose.
 
 ## Milestone 1: Product Shape
 
